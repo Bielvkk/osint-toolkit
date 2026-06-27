@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+# nao versionar imagens/dados de teste com dados reais
+*.jpg
+*.jpeg
+*.png
+casos/

@@ -1,0 +1,3 @@
+# Dependencias do kit (todas Python puro - rodam no a-Shell, Termux e PC)
+exifread
+phonenumbers
